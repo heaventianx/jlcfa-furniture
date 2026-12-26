@@ -1,0 +1,4 @@
+interface:
+  display_name: "嘉立创 FA 铝型材家具设计"
+  short_description: "按统一的宽长高定义设计衣柜、岛台和抽屉，复核型材孔位与板材装配"
+  default_prompt: "使用 $jlcfa-furniture 读取当前图纸，按 W、L、H 标出框架尺寸，核对每个连接孔与端面攻丝，先不改图。"
